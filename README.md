@@ -3,7 +3,7 @@
 > **Fix ChatGPT "dumbing down" with a browser extension.** It transparently spoofs the page's JavaScript timezone to a timezone of your choice — functionally identical to Chrome DevTools → Sensors → Timezone, but **you never have to open DevTools again**.
 
 [![Tests](https://github.com/canglei9527/chatgpt-tz-fix/actions/workflows/test.yml/badge.svg)](https://github.com/canglei9527/chatgpt-tz-fix/actions/workflows/test.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
 
 **English** · [简体中文](README.zh-CN.md)
 
@@ -369,4 +369,4 @@ Edit `src/tz-shim.js` for the shim logic; `node tools/build.cjs` copies it to `e
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0 (MIT + NO CLAUDE)](LICENSE) — original materials only; prior license grants and third-party licenses remain valid.
